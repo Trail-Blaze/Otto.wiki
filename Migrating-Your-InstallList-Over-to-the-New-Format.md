@@ -29,8 +29,23 @@ The line containing `InstallList` (in quotes)
 The **LAST** parenthesis in the file (scroll down all the way)
 ![image](https://user-images.githubusercontent.com/34188635/172259105-f0a5a05a-e7c2-4b5e-aadc-bcd6eab1f538.png)
 
-Finally, delete **ALL** numbers along with their colons
+Then, delete **ALL** numbers along with their colons
 ![image](https://user-images.githubusercontent.com/34188635/172259266-bc55a925-a1d8-46ba-8ea9-42aba5ea8db2.png)
+
+6. **FINALLY**, change the first and last line of the file from a parenthesis to a square bracket.
+
+First line from parenthesis
+![image](https://user-images.githubusercontent.com/34188635/172260827-5b5051b9-b5c4-420c-b00a-e2718aab8252.png)
+
+to square bracket 
+![image](https://user-images.githubusercontent.com/34188635/172260905-be69a170-ee19-495b-b818-9318705ab27a.png)
+
+Last line from parenthesis 
+![image](https://user-images.githubusercontent.com/34188635/172260970-2ecc04b8-3424-496f-9b4c-0f0825606202.png)
+
+to square bracket 
+![image](https://user-images.githubusercontent.com/34188635/172261003-96db7a7f-b1c9-4c58-a126-e5b540b33b7a.png)
+
 
 ### And you're done! Hit save and you can now reload Blaze and everything should work as it should.
 ### _(You can ignore the notice that still may show up)_
