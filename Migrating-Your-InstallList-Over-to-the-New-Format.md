@@ -28,4 +28,4 @@ The **LAST** parenthesis in the file (scroll down all the way)
 Finally, delete **ALL** numbers along with their colons
 ![image](https://user-images.githubusercontent.com/34188635/172259266-bc55a925-a1d8-46ba-8ea9-42aba5ea8db2.png)
 
-### And you're done! Hit save and you can now reload Blaze and everything should work as it should. (You can ignore the notice that still may show up)
+### And you're done! Hit save and you can now reload Blaze and everything should work as it should. _(You can ignore the notice that still may show up)_
