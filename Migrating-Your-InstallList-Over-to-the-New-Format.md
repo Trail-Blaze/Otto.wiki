@@ -9,7 +9,7 @@ Migrating is easy, and only requires a few steps.
 
 ![image](https://user-images.githubusercontent.com/34188635/172258541-89781e83-7602-4e6b-ac8b-1483792cf7e5.png)
 
-3. Click on this link in the announcements pane. This should open up an editor for the file. If instead the windows **App Picker** opens up, choose **Notepad** under **Other Options** (you might need to click on **More Options**) and click on **OK**
+3. Click on this link in the announcements pane. This should open up an editor for the file. If instead the Windows **App Picker** opens up, choose **Notepad** under **Other Options** (you might need to click on **More Options**) and click on **OK**
 
 ![image](https://user-images.githubusercontent.com/34188635/172258467-4e1ff2f1-2242-463a-b3a5-c6facb7df4c6.png)
 
@@ -28,4 +28,5 @@ The **LAST** parenthesis in the file (scroll down all the way)
 Finally, delete **ALL** numbers along with their colons
 ![image](https://user-images.githubusercontent.com/34188635/172259266-bc55a925-a1d8-46ba-8ea9-42aba5ea8db2.png)
 
-### And you're done! Hit save and you can now reload Blaze and everything should work as it should. _(You can ignore the notice that still may show up)_
+### And you're done! Hit save and you can now reload Blaze and everything should work as it should.
+### _(You can ignore the notice that still may show up)_
