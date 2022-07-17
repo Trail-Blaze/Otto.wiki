@@ -17,7 +17,7 @@ If instead the Windows **App Picker** opens up, choose **Notepad** under **Other
 
 ![image](https://user-images.githubusercontent.com/34188635/172258467-4e1ff2f1-2242-463a-b3a5-c6facb7df4c6.png)
 
-4. A file should now open an look similar to such.
+4. A file should now open and look similar to such.
 
 ![image](https://user-images.githubusercontent.com/34188635/172258782-b18fe10e-6398-47c6-9b77-313e5c4652d5.png)
 
